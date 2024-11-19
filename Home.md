@@ -6,7 +6,7 @@
 	<link rel="stylesheet"href=gifs2.css>
 </head>
 <body>
-<center><img src="![Lou Francoz. Etudiante en cyber sécurité.la cyber sécurité, le futur.](file:///C:/La%20Plateforme/Lou%20francoz%20(3).png)"width=50% height="20%"></center>
+<img src="![Lou Francoz. Etudiante en cyber sécurité.la cyber sécurité, le futur.]![Lou Francoz Etudiante en cyber sécyrité la cyber sécurité, le futur](file:///C:/La%20Plateforme/Lou%20francoz%20(3).png))"width=50% height="20%">
 <center><h1>Salut Salut !</h1></center>
 <h2>&#x1F382j'ai 17 ans</h2>
 <h2>&#x1F4BB je suis étudiante en cybersécurité a la plateforme a Marseille</h2>
